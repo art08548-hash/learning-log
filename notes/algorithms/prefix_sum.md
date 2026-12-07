@@ -1,6 +1,6 @@
 # 📒 前缀和 知识笔记
 
-> 2026-11-03 系统学习。配套练习见 [algorithms/prefix_sum/](../algorithms/prefix_sum/)
+> 2026-11-03 系统学习。配套练习见 [algorithms/prefix_sum/](../../algorithms/prefix_sum/)
 
 ---
 

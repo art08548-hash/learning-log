@@ -46,7 +46,7 @@
 #       best_w = ws 里，让损失 L 对 w 的斜率最接近 0 的那个 w
 #                （斜率必须用任务 3 的 dloss_dw 来算）
 #
-# 📘 知识卡：notes/calculus.md 卡 8～10
+# 📘 知识卡：notes/ai/calculus.md 卡 8～10
 # 🚫 你写的函数里不许调用 slope_central、np.gradient、sympy（测量仪只给自测验货用）
 
 #

@@ -1,6 +1,6 @@
 # 📒 排序 知识笔记
 
-> 2026-11-05 开始学习。配套练习见 [algorithms/sorting/](../algorithms/sorting/)
+> 2026-11-05 开始学习。配套练习见 [algorithms/sorting/](../../algorithms/sorting/)
 
 ---
 
@@ -101,9 +101,9 @@ Python 自带 `sorted()` 和 `list.sort()`，用的是 Timsort，O(n log n)，�
 
 ### 📘 标准写法：Dijkstra 三路分区（一遍扫完） 📌 待学习
 
-> 📌 **待学习**：2026-11-09 标记，之后要仔细学一遍，最好自己默写出来跑通 [quick_sort3.py](../algorithms/sorting/quick_sort3.py) 的自测
+> 📌 **待学习**：2026-11-09 标记，之后要仔细学一遍，最好自己默写出来跑通 [quick_sort3.py](../../algorithms/sorting/quick_sort3.py) 的自测
 
-> 2026-11-09 三色军团通关后补充。代码见 [quick_sort3.py](../algorithms/sorting/quick_sort3.py)
+> 2026-11-09 三色军团通关后补充。代码见 [quick_sort3.py](../../algorithms/sorting/quick_sort3.py)
 
 三个指针 `lt`、`i`、`gt` 把 `a[lo..hi]` 分成**四段**，循环中始终保持：
 
@@ -133,7 +133,7 @@ Python 自带 `sorted()` 和 `list.sort()`，用的是 Timsort，O(n log n)，�
 
 ## 卡 5：非比较排序（计数排序、桶排序）
 
-> 2026-11-07 自己想出来的，见 [D15](derived.md#d-counting-bucket)
+> 2026-11-07 自己想出来的，见 [D15](../derived.md#d-counting-bucket)
 
 | | 思路 | 复杂度 | 局限 |
 |---|---|---|---|

@@ -11,7 +11,7 @@
 #
 # 🎯 每个任务的说明就写在要实现的位置正上方，按顺序做，每做完一个就能跑一次自测
 #
-# 📘 知识卡：notes/linear_regression.md 卡 1～4
+# 📘 知识卡：notes/ai/linear_regression.md 卡 1～4
 # 🚫 不许用 np.polyfit、np.linalg.lstsq、np.linalg.solve、sklearn 等现成的拟合工具
 # 🚫 除了 train 里那个「走 n_steps 步」的循环，其他地方不许写 for 循环
 #

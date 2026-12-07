@@ -10,7 +10,7 @@
 #
 # 🎯 任务就写在每个要实现的位置正上方，按顺序做，每做完一个就能跑一次自测
 #
-# 📘 知识卡：notes/calculus.md 卡 15～17
+# 📘 知识卡：notes/ai/calculus.md 卡 15～17
 # 🚫 不许用 np.polyfit、np.linalg.lstsq、sklearn 等现成的拟合工具
 
 #

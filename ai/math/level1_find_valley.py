@@ -45,7 +45,7 @@
 #       direction_if_positive = 站在一个斜率为正的地方，想往低处走，
 #                               应该往 "left"（w 变小）还是 "right"（w 变大）？
 #
-# 📘 知识卡：notes/calculus.md 卡 1～7
+# 📘 知识卡：notes/ai/calculus.md 卡 1～7
 # 🚫 不许用 np.gradient、sympy 等现成的求导工具
 
 #

@@ -48,7 +48,7 @@
 #       w_should = 想让损失变小，旋钮 w 应该 "increase"（调大）还是 "decrease"（调小）？
 #       b_should = 想让损失变小，旋钮 b 应该 "increase" 还是 "decrease"？
 #
-# 📘 知识卡：notes/calculus.md 卡 11～14
+# 📘 知识卡：notes/ai/calculus.md 卡 11～14
 # 🚫 任务 2～4 你写的函数里不许调用 numeric_grad、np.gradient、sympy
 
 #

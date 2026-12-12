@@ -29,76 +29,95 @@
 
 ### 📂 按算法种类
 
+> 💻 = 写了代码　💬 = 思路通过（口述，还没写代码）。💬 的题汇总在下面的「[💬 → 💻 待用代码实现](#todo-code)」，心情好的时候来实现
+
 #### 双指针 / 滑动窗口 / 二分查找 ✅
 | 题目 | 日期 |
 |---|---|
-| 对撞指针、快慢指针 | [11-01](logs/2026-11-01.md) |
-| LeetCode 3 无重复字符的最长子串、209 长度最小的子数组、904 水果成篮（滑动窗口） | [11-01](logs/2026-11-01.md) |
-| 基础二分 | [11-01](logs/2026-11-01.md) |
+| 💻 对撞指针、快慢指针 | [11-01](logs/2026-11-01.md) |
+| 💻 LeetCode 3 无重复字符的最长子串、209 长度最小的子数组、904 水果成篮（滑动窗口） | [11-01](logs/2026-11-01.md) |
+| 💻 基础二分 | [11-01](logs/2026-11-01.md) |
 
 #### 哈希表 ✅
 | 题目 | 日期 |
 |---|---|
-| set / dict 基础；LeetCode 1 两数之和、49 字母异位词分组 | [11-01](logs/2026-11-01.md) |
+| 💻 set / dict 基础；LeetCode 1 两数之和、49 字母异位词分组 | [11-01](logs/2026-11-01.md) |
 
 #### 链表 ✅
 | 题目 | 日期 |
 |---|---|
-| 反转链表、快慢指针、合并 / 删除节点 | [11-01](logs/2026-11-01.md) |
+| 💻 反转链表、快慢指针、合并 / 删除节点 | [11-01](logs/2026-11-01.md) |
 
 #### 前缀和 & 差分 ✅ · 笔记：[前缀和](notes/algorithms/prefix_sum.md)
 | 关卡 | 日期 | 代码 |
 |---|---|---|
-| 南瓜街的糖果账本（LeetCode 560） | [11-02](logs/2026-11-02.md) | [pumpkin_street.py](algorithms/prefix_sum/pumpkin_street.py) |
-| 第 1 关 金库流水账 | [11-03](logs/2026-11-03.md) | [gold_vault.py](algorithms/prefix_sum/gold_vault.py) |
-| 第 2 关 圣水矿脉勘探（二维前缀和） | [11-03](logs/2026-11-03.md) | [elixir_map.py](algorithms/prefix_sum/elixir_map.py) |
-| 第 3 关 药水工坊 | [11-05](logs/2026-11-05.md) | [potion_workshop.py](algorithms/prefix_sum/potion_workshop.py) |
-| 第 4 关 均势部落战 | [11-05](logs/2026-11-05.md) | [balanced_squad.py](algorithms/prefix_sum/balanced_squad.py) |
-| 第 5 关 援军调度（差分） | [11-05](logs/2026-11-05.md) | [reinforcements.py](algorithms/prefix_sum/reinforcements.py) |
+| 💻 南瓜街的糖果账本（LeetCode 560） | [11-02](logs/2026-11-02.md) | [pumpkin_street.py](algorithms/prefix_sum/pumpkin_street.py) |
+| 💻 第 1 关 金库流水账 | [11-03](logs/2026-11-03.md) | [gold_vault.py](algorithms/prefix_sum/gold_vault.py) |
+| 💻 第 2 关 圣水矿脉勘探（二维前缀和） | [11-03](logs/2026-11-03.md) | [elixir_map.py](algorithms/prefix_sum/elixir_map.py) |
+| 💻 第 3 关 药水工坊 | [11-05](logs/2026-11-05.md) | [potion_workshop.py](algorithms/prefix_sum/potion_workshop.py) |
+| 💻 第 4 关 均势部落战 | [11-05](logs/2026-11-05.md) | [balanced_squad.py](algorithms/prefix_sum/balanced_squad.py) |
+| 💻 第 5 关 援军调度（差分） | [11-05](logs/2026-11-05.md) | [reinforcements.py](algorithms/prefix_sum/reinforcements.py) |
 
 #### 排序 🔄 · 笔记：[排序](notes/algorithms/sorting.md)
 | 关卡 | 日期 | 代码 |
 |---|---|---|
-| 第 1 关 两军会师（合并两个有序列表） | [11-05](logs/2026-11-05.md) | [merge_two.py](algorithms/sorting/merge_two.py) |
-| 第 2 关 全军整编（归并排序） | [11-06](logs/2026-11-06.md) | [merge_sort.py](algorithms/sorting/merge_sort.py) |
-| 第 3 关 指挥官站队（分区） | [11-07](logs/2026-11-07.md) | [partition.py](algorithms/sorting/partition.py) |
-| 第 4 关 全军大阅兵（快速排序） | [11-08](logs/2026-11-08.md) | [quick_sort.py](algorithms/sorting/quick_sort.py) |
-| 附加挑战 三色军团（三路分区） | [11-09](logs/2026-11-09.md) | [quick_sort3.py](algorithms/sorting/quick_sort3.py) |
+| 💻 第 1 关 两军会师（合并两个有序列表） | [11-05](logs/2026-11-05.md) | [merge_two.py](algorithms/sorting/merge_two.py) |
+| 💻 第 2 关 全军整编（归并排序） | [11-06](logs/2026-11-06.md) | [merge_sort.py](algorithms/sorting/merge_sort.py) |
+| 💻 第 3 关 指挥官站队（分区） | [11-07](logs/2026-11-07.md) | [partition.py](algorithms/sorting/partition.py) |
+| 💻 第 4 关 全军大阅兵（快速排序） | [11-08](logs/2026-11-08.md) | [quick_sort.py](algorithms/sorting/quick_sort.py) |
+| 💻 附加挑战 三色军团（三路分区） | [11-09](logs/2026-11-09.md) | [quick_sort3.py](algorithms/sorting/quick_sort3.py) |
 | 第 5 关 Boss | ⬜ | — |
 
 #### 位运算 ✅ · 笔记：[位运算](notes/algorithms/bit_manipulation.md)
 | 题目 | 难度 | 日期 |
 |---|---|---|
-| 毒药和小白鼠（1000 瓶酒，只喂一轮） | 思维题 | [11-30](logs/2026-11-30.md) |
-| 毒药和小白鼠加强版（LeetCode 458，能喂两轮） | Hard | [11-30](logs/2026-11-30.md) |
-| 缺失数字（LeetCode 268，求和 + 异或） | Easy | [11-30](logs/2026-11-30.md) |
-| 两只孤独的袜子（LeetCode 260） | Medium | [12-06](logs/2026-12-06.md) |
-| 三胞胎袜子（LeetCode 137） | Medium | [12-06](logs/2026-12-06.md) |
+| 💬 毒药和小白鼠（1000 瓶酒，只喂一轮） | 思维题 | [11-30](logs/2026-11-30.md) |
+| 💬 毒药和小白鼠加强版（LeetCode 458，能喂两轮） | Hard | [11-30](logs/2026-11-30.md) |
+| 💬 缺失数字（LeetCode 268，求和 + 异或） | Easy | [11-30](logs/2026-11-30.md) |
+| 💬 两只孤独的袜子（LeetCode 260） | Medium | [12-06](logs/2026-12-06.md) |
+| 💬 三胞胎袜子（LeetCode 137） | Medium | [12-06](logs/2026-12-06.md) |
 
 #### 数组 · 一遍扫描 / 股票买卖系列 🔄 · 笔记：[股票买卖系列](notes/algorithms/stock_trading.md)
 | 题目 | 难度 | 日期 |
 |---|---|---|
-| 内存倒爷：只买卖一次（LeetCode 121） | Easy | [12-06](logs/2026-12-06.md) |
-| 内存倒爷 2：买卖任意多次（LeetCode 122） | Medium | [12-06](logs/2026-12-06.md) |
-| 内存倒爷 3：每笔交易有手续费（LeetCode 714） | Medium | [12-06](logs/2026-12-06.md) |
-| 内存倒爷 4：卖出后冷冻一天（LeetCode 309） | Medium | [12-07](logs/2026-12-07.md) |
+| 💬 内存倒爷：只买卖一次（LeetCode 121） | Easy | [12-06](logs/2026-12-06.md) |
+| 💬 内存倒爷 2：买卖任意多次（LeetCode 122） | Medium | [12-06](logs/2026-12-06.md) |
+| 💬 内存倒爷 3：每笔交易有手续费（LeetCode 714） | Medium | [12-06](logs/2026-12-06.md) |
+| 💬 内存倒爷 4：卖出后冷冻一天（LeetCode 309） | Medium | [12-07](logs/2026-12-07.md) |
 | 最多买卖两次（LeetCode 123） | Hard | ⬜ 下一题 |
 | 最多买卖 k 次（LeetCode 188） | Hard | ⬜ |
 
 #### 动态规划（中等题热身）🔄 · 笔记：[动态规划](notes/algorithms/dp.md)
 | 题目 | 难度 | 日期 |
 |---|---|---|
-| 部落夜袭（LeetCode 198 打家劫舍） | Medium | [12-10](logs/2026-12-10.md) |
-| 矿车寻路（LeetCode 62 不同路径） | Medium | [12-10](logs/2026-12-10.md) |
-| 矿车省油（LeetCode 64 最小路径和） | Medium | [12-11](logs/2026-12-10.md) |
-| 金币找零（LeetCode 322 零钱兑换） | Medium | [12-11](logs/2026-12-10.md) |
+| 💬 部落夜袭（LeetCode 198 打家劫舍） | Medium | [12-10](logs/2026-12-10.md) |
+| 💬 矿车寻路（LeetCode 62 不同路径） | Medium | [12-10](logs/2026-12-10.md) |
+| 💬 矿车省油（LeetCode 64 最小路径和） | Medium | [12-11](logs/2026-12-10.md) |
+| 💬 金币找零（LeetCode 322 零钱兑换） | Medium | [12-11](logs/2026-12-10.md) |
 | 法术连击（LeetCode 152 乘积最大子数组） | Medium | 📌 先记着（12-11），之后回来 |
 
 #### 🧮 数学思维题（概率 / 计数）
 | 题目 | 日期 |
 |---|---|
-| 生日问题、绳子绕地球、三门问题（含主持人不知情的追问） | [11-30](logs/2026-11-30.md) |
-| AIME 瞎猜：45 题至少蒙对一道 | [12-08](logs/2026-12-08.md) |
+| 💬 生日问题、绳子绕地球、三门问题（含主持人不知情的追问） | [11-30](logs/2026-11-30.md) |
+| 💬 AIME 瞎猜：45 题至少蒙对一道 | [12-08](logs/2026-12-08.md) |
+
+<a id="todo-code"></a>
+#### 💬 → 💻 待用代码实现
+思路已经通过、还没写代码的题。写完后把 💬 改成 💻，代码放进 `algorithms/<种类>/`。
+
+| 题目 | 种类 | 思路记录 |
+|---|---|---|
+| 毒药和小白鼠 / 加强版（LeetCode 458） | 位运算 | [11-30](logs/2026-11-30.md) |
+| 缺失数字（LeetCode 268） | 位运算 | [11-30](logs/2026-11-30.md) |
+| 两只孤独的袜子（LeetCode 260） | 位运算 | [12-06](logs/2026-12-06.md) |
+| 三胞胎袜子（LeetCode 137） | 位运算 | [12-06](logs/2026-12-06.md) |
+| 内存倒爷 1～3（LeetCode 121、122、714） | 股票买卖 | [12-06](logs/2026-12-06.md) |
+| 内存倒爷 4：冷冻期（LeetCode 309） | 股票买卖 / DP | [12-07](logs/2026-12-07.md) |
+| 部落夜袭（LeetCode 198） | DP | [12-10](logs/2026-12-10.md) |
+| 矿车寻路（LeetCode 62） | DP | [12-10](logs/2026-12-10.md) |
+| 矿车省油（LeetCode 64） | DP | [12-10](logs/2026-12-10.md) |
+| 金币找零（LeetCode 322） | DP | [12-10](logs/2026-12-10.md) |
 
 ### 📌 算法待学习
 - [ ] **Dijkstra 三路分区（一遍扫完）**：`lt`、`i`、`gt` 三指针维持四段，和 `a[gt]` 交换后 `i` 不动 → [排序笔记 卡 6](notes/algorithms/sorting.md#-标准写法dijkstra-三路分区一遍扫完--待学习)、[代码](algorithms/sorting/quick_sort3.py)（2026-11-09 标记）

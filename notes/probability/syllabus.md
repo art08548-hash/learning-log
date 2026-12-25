@@ -4,7 +4,7 @@
 
 | 单元 | 主题 | 中文 | 之前学过的 | 状态 |
 |---|---|---|---|---|
-| 01 | Permutations & Combinations | 排列组合 |  | 🔄 1-1 💬 ✅ 12-25；1-2 开题 |
+| 01 | Permutations & Combinations | 排列组合 |  | 🔄 1-1 💬 ✅ 12-25；1-2 完成 12-25（2 问自己做出，2 问看解法） |
 | 02 | Random Events & Probability Rules | 随机事件与概率法则 |  | ⬜ |
 | 03 | Conditional Probability & Independence | 条件概率与独立性 |  | ⬜ |
 | 04 | Law of Total Probability & Bayes’ Theorem | 全概率公式与贝叶斯定理 |  | ⬜ |

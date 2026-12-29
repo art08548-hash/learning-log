@@ -18,7 +18,7 @@
 | 12 | Law of Large Numbers | 大数定律 |  | ⬜ |
 | 13 | Central Limit Theorem | 中心极限定理 |  | ⬜ |
 | 14 | Fundamentals of Mathematical Statistics | 数理统计基础 |  | ⬜ |
-| 15 | Sampling Distributions | 抽样分布 |  | ⬜ |
+| 15 | Sampling Distributions | 抽样分布 | 卡方分布（卡 23～25，12-29） | ⬜ |
 | 16 | Method of Moments | 矩估计 |  | ⬜ |
 | 17 | Maximum Likelihood Estimation | 最大似然估计 |  | ⬜ |
 | 18 | Properties of Estimators | 估计量的性质 |  | ⬜ |

@@ -61,3 +61,23 @@ token_ids:  [ 很早的 | 前文，已吐出 | 还没吐出 ]
 - `prefix_text` = decode(前文)
 - `new_text` = decode(前文 + 还没吐出的)
 - 新文字 = `new_text` 比 `prefix_text` 多出来的部分
+
+---
+
+## 卡 6：看懂这段代码要用的 Rust（对照 Python）
+
+| Rust | Python | 说明 |
+|---|---|---|
+| `let a = 1;` | `a = 1` | 默认**不能改** |
+| `let mut a = 1;` | `a = 1` | 加 `mut` 才能改 |
+| `&mut self` | `self` | 这个方法会修改对象 |
+| `-> Result<String>` | 返回 `str` 或抛异常 | 成功是 `Ok(值)`，失败是 `Err(错误)` |
+| `Ok(text)` | `return text` | 最后一行不写分号，就是返回值 |
+| `f(x)?` | 异常自动往上抛 | 失败就立刻返回错误，成功就取出值 |
+| `String::new()` | `""` | 空字符串 |
+| `v.push(x)` | `v.append(x)` | |
+| `&v[a..b]` | `v[a:b]` | `&` 是借来看，不复制 |
+| `&&`、`!x` | `and`、`not x` | |
+| `s[a..].to_string()` | `s[a:]` | 切出来的是借的，`to_string()` 复制成自己的 |
+| `assert_eq!(a, b)` | `assert a == b` | 带 `!` 的是宏 |
+| `x.unwrap()` | 取值，失败就崩 | 测试里常用 |
